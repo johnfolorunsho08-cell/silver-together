@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "SilverTogether0c60",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
